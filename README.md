@@ -9,7 +9,7 @@ This repository holds the public catalog, promotional artwork and standalone bro
 1. Verify the standalone browser release in its independent development repository. Keep development files, raw artwork, source maps, platform packages, credentials and private history there.
 2. Put only the tested browser files and required notices in `games/<slug>/`. Use relative asset paths and a unique browser storage key. Keep existing slugs stable.
 3. For a new title, add a catalog record to `hub.js`, a cover in `media/` and an illustration for any new category. Keep third-party notices with their files.
-4. Preview from the repository's parent directory with `python3 -m http.server 8080 --bind 127.0.0.1` and open `http://127.0.0.1:8080/CGYTP/`. Check navigation, phone rotation, game launch and save/reload.
+4. Preview from this repository’s root with `python3 -m http.server 8080 --bind 127.0.0.1` and open `http://127.0.0.1:8080/`. Check navigation, phone rotation, game launch and save/reload.
 5. Review the public diff, commit on `main`, then publish the same commit with `git push --atomic origin main main:gh-pages`. GitHub Pages uses the root of the public `gh-pages` branch. Verify the site and the game URL after publication. Revert a bad release with a new commit and repeat the checks.
 
 ## Ownership
