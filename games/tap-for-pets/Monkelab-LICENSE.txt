@@ -1,0 +1,15 @@
+Tap for Pets
+Copyright © 2026 Monkelab. All rights reserved.
+
+Monkelab owns the original game code, pet illustrations, rigs, animations,
+backgrounds, interface artwork, visual effects, music and sounds created
+for Tap for Pets. The Monkelab name and logo belong to Monkelab.
+
+You may play this game for personal use. Public access to the build does
+not grant permission to extract or reuse its assets, redistribute the
+game, sell copies, or modify and republish its code or artwork.
+
+Third-party works remain the property of their respective owners and
+retain their own licenses. Lilita One and Nunito are distributed under
+the SIL Open Font License. See LilitaOne-LICENSE.txt and Nunito-LICENSE.txt.
+Platform SDKs, where present, remain subject to their providers’ terms.

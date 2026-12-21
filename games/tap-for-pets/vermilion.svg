@@ -1,0 +1,8 @@
+<svg viewBox="0 0 340 114" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="red" x2="0" y2="1"><stop stop-color="#f64832"/><stop offset=".68" stop-color="#dc191b"/><stop offset="1" stop-color="#ae0819"/></linearGradient><filter id="tooth"><feTurbulence baseFrequency=".6" numOctaves="2"/></filter></defs>
+<path fill="#840214" d="M0 0H340V114H0Z"/><path fill="url(#red)" d="M0 0H340L338 100L0 103Z"/>
+<path fill="#ff9a84" d="M0 3L304 0L340 8L237 5L0 9Z"/>
+<path fill="#ff6962" opacity=".55" d="M0 60L284 51L5 67ZM338 78L181 85L340 85Z"/>
+<path fill="#b10013" opacity=".51" d="M0 10L340 19L140 23L0 20ZM180 102L339 94V101Z"/>
+<rect width="340" height="114" opacity=".13" filter="url(#tooth)"/>
+</svg>

@@ -1,0 +1,10 @@
+Monkelab Games
+Copyright © 2026 Monkelab. All rights reserved.
+
+Monkelab owns the original browser code, interface, game content, artwork,
+animations, audio, name and logos. The public website supports personal
+play. No license is granted to repackage, sell, redistribute or reuse the
+code, game builds, artwork or brand assets.
+
+Third-party rights and license grants remain unchanged. See
+media/Nunito-LICENSE.txt and the license files within each game.

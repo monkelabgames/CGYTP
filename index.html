@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="author" content="Monkelab" />
+    <meta name="copyright" content="© 2026 Monkelab. All rights reserved." />
+    <meta name="theme-color" content="#101115" />
+    <meta
+      name="description"
+      content="Play Monkelab games in your browser. Start with Tap for Pets, a one-touch timing game with 70 animals to collect."
+    />
+    <title>Monkelab Games</title>
+    <link rel="icon" href="./media/monkelab.webp" />
+    <link rel="stylesheet" href="./hub.css" />
+    <script src="./hub.js" defer></script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none" aria-hidden="true">
+      <symbol viewBox="0 0 24 24" id="search">
+        <circle cx="10" cy="10" r="7" />
+        <path d="m15.5 15.5 5.5 5.5" />
+      </symbol>
+      <symbol viewBox="0 0 24 24" id="heart">
+        <path
+          d="M20.2 4.8c-2.25-2.14-6-1.6-8.2 1.07C9.8 3.2 6.05 2.66 3.8 4.8c-3.07 2.97-2.61 7.1.33 9.95L12 21.4l7.87-6.65c2.94-2.85 3.4-6.98.33-9.95Z"
+        />
+      </symbol>
+      <symbol viewBox="0 0 24 24" id="sun">
+        <circle cx="12" cy="12" r="4.4" />
+        <path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6m12.8 12.8L20 20M4 20l1.6-1.6M18.4 5.6 20 4" />
+      </symbol>
+      <symbol viewBox="0 0 24 24" id="moon">
+        <path d="M21.2 13A9.4 9.4 0 0 1 11 2.8 9.45 9.45 0 1 0 21.2 13Z" />
+      </symbol>
+      <symbol viewBox="0 0 24 24" id="play">
+        <path
+          d="M5 4.7Q5 1.9 7.5 3.4L20 10.6Q22.1 12 20 13.4L7.5 20.6Q5 22.1 5 19.3Z"
+          fill="currentColor"
+          stroke="none"
+        />
+      </symbol>
+      <symbol viewBox="0 0 24 24" id="star">
+        <path d="m12 2 3 6.5 7 1-5.1 5 .95 7-5.85-3.4-5.85 3.4.95-7-5.1-5 7-1Z" fill="currentColor" />
+      </symbol>
+      <symbol viewBox="0 0 24 24" id="arrow"><path d="M4 12h16m-7-7 7 7-7 7" /></symbol>
+      <symbol viewBox="0 0 24 24" id="cross"><path d="m6 6 12 12M18 6 6 18" /></symbol>
+    </svg>
+    <header>
+      <div class="wrap nav">
+        <a href="./" class="brand" aria-label="Monkelab Games home"
+          ><span><img src="./media/monkelab.webp" alt="" /></span><b>Monkelab <em>Games</em></b></a
+        >
+        <label class="search"
+          ><svg><use href="#search" /></svg
+          ><input
+            id="query"
+            type="search"
+            placeholder="Search games"
+            aria-label="Search games"
+            autocomplete="off"
+          /><kbd>/</kbd></label
+        >
+        <button class="favorite" aria-pressed="false">
+          <svg><use href="#heart" /></svg><span>Favorites</span>
+        </button>
+        <button class="theme" aria-label="Light mode">
+          <svg><use href="#sun" /></svg>
+        </button>
+      </div>
+    </header>
+    <main class="wrap">
+      <noscript><a href="./games/tap-for-pets/">Play Tap for Pets</a></noscript>
+      <div class="results" hidden>
+        <h1 aria-live="polite"></h1>
+        <button id="clear">
+          Show all <svg><use href="#cross" /></svg>
+        </button>
+      </div>
+      <section id="games" aria-label="Games"></section>
+      <section id="browse" aria-labelledby="categories">
+        <h2 id="categories">Browse by category</h2>
+        <div id="tiles"></div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Monkelab. All rights reserved.</span><button id="credits">Credits &amp; licenses</button>
+      </div>
+    </footer>
+    <dialog aria-labelledby="rights">
+      <form method="dialog">
+        <button aria-label="Close">
+          <svg><use href="#cross" /></svg>
+        </button>
+      </form>
+      <h2 id="rights">Credits &amp; licenses</h2>
+      <p>Monkelab created Tap for Pets and this game browser. © 2026 Monkelab. All rights reserved.</p>
+      <p>
+        Monkelab owns the original code, characters, artwork, animations, music, sound effects and brand
+        assets. Third-party materials retain their own licenses.
+      </p>
+      <a href="./LICENSE.txt">Browser notice</a> ·
+      <a href="./games/tap-for-pets/Monkelab-LICENSE.txt">Game notice</a>
+      <p>Fonts under the SIL Open Font License</p>
+      <a href="./media/Nunito-LICENSE.txt">Nunito</a> ·
+      <a href="./games/tap-for-pets/LilitaOne-LICENSE.txt">Lilita One</a>
+    </dialog>
+  </body>
+</html>

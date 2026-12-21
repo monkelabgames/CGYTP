@@ -1,0 +1,16 @@
+<svg viewBox="0 0 380 108" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="wood" x2=".08" y2="1">
+<stop stop-color="#743332"/><stop offset=".45" stop-color="#af5029"/><stop offset=".88" stop-color="#ce692f"/><stop offset="1" stop-color="#92442a"/></linearGradient>
+<filter id="grain"><feTurbulence baseFrequency=".51" numOctaves="2" stitchTiles="stitch"/></filter>
+</defs>
+<path d="M7 3H374L380 101L0 104Z" fill="#6c2b1e"/>
+<path d="M0 0H380V99L0 102Z" fill="url(#wood)"/>
+<g fill="none" stroke="#552021" opacity=".45">
+<path d="M-6 24C84 16 125 52 214 18S316 21 388 21M-3 20Q84 10 125 24T212 15M-10 56Q87 32 202 48T391 43M265 36Q321 22 389 37M-8 77C96 54 66 105 194 86S288 71 395 83M109 100Q164 101 211 88T329 89T388 94" stroke-width="3"/>
+<path d="M0 64Q99 42 132 69T221 71Q273 46 387 64M-4 9Q40 14 69 7T234 4M210 36Q258 -7 351 17M-9 80Q33 72 88 93M36 27L93 30" stroke-width="1.6"/>
+</g>
+<path fill="#65232a" d="M380 55L321 64L380 62ZM0 84L50 88L0 91ZM0 9L45 5L0 4Z"/>
+<path fill="#ffce8c" opacity=".3" d="M0 0H380V5L30 4L0 11ZM0 69Q99 49 132 75L69 65Z"/>
+<rect width="380" height="108" filter="url(#grain)" opacity=".115"/>
+</svg>
